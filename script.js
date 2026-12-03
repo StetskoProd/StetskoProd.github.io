@@ -62,7 +62,7 @@
       "footer.source": "Source on GitHub"
     },
     uk: {
-      "meta.title": "Сергій Стецько — Full-Stack розробник",
+      "meta.title": "Сергій Стецко — Full-Stack розробник",
       "nav.focus": "Фокус",
       "nav.stack": "Стек",
       "nav.work": "Проєкти",
@@ -70,7 +70,7 @@
       "nav.contact": "Контакти",
       "hero.status": "Відкритий до цікавих проєктів",
       "hero.location": "Україна",
-      "hero.name": "Сергій Стецько",
+      "hero.name": "Сергій Стецко",
       "hero.subtitle": "Full-Stack розробник \u00b7 Backend-системи \u00b7 API та AI-автоматизація",
       "hero.bio": "Створюю сучасні вебдодатки, надійні backend-сервіси, API-інтеграції та інструменти автоматизації на базі AI.",
       "hero.chip1": "Вебдодатки",
@@ -117,7 +117,7 @@
       "contact.title": "Створімо щось надійне разом",
       "contact.desc": "Відкритий до проєктів з backend-архітектури, full-stack вебдодатків, API-інтеграцій та AI-автоматизації.",
       "contact.githubBtn": "Профіль на GitHub",
-      "footer.copy": "\u00a9 2026 Сергій Стецько (@StetskoProd)",
+      "footer.copy": "\u00a9 2026 Сергій Стецко (@StetskoProd)",
       "footer.source": "Код на GitHub"
     }
   };
